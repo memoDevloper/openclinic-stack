@@ -1,0 +1,23 @@
+# Dependencies
+/vendor
+
+# Environment
+.env
+.env.*.php
+!.env.example
+
+# PHPUnit / testing caches
+.phpunit.result.cache
+.phpunit.cache/
+/coverage
+
+# IDE folders
+/.idea
+/.vscode
+/nbproject
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
